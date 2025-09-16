@@ -3,7 +3,7 @@ import { useEffect, useState, useMemo, useCallback } from 'react';
 import { Todo, TodoFilter } from '@/types/todo';
 import { Platform } from 'react-native';
 
-const storage = {
+export const storage = {
   async getItem(key: string): Promise<string | null> {
     if (Platform.OS === 'web') {
       return localStorage.getItem(key);

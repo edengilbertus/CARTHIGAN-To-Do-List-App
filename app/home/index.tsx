@@ -13,7 +13,7 @@ import { TodoProvider, useTodos } from '@/hooks/todo-store';
 import { TodoItem } from '@/components/TodoItem';
 import { AddTodoModal } from '@/components/AddTodoModal';
 import { FilterTabs } from '@/components/FilterTabs';
-import { DottedPill } from '@/components/DottedPill';
+import { ProfilePhoto } from '@/components/ProfilePhoto';
 import { Todo } from '@/types/todo';
 
 function TodoListContent() {
@@ -48,7 +48,7 @@ function TodoListContent() {
     return (
       <View style={[styles.container, { paddingTop: insets.top }]}>
         <View style={styles.loadingContainer}>
-          <DottedPill width={100} height={60} />
+          <ProfilePhoto size={60} />
           <Text style={styles.loadingText}>Loading your tasks...</Text>
         </View>
       </View>
@@ -61,7 +61,7 @@ function TodoListContent() {
       
       <View style={styles.header}>
         <View style={styles.titleContainer}>
-          <DottedPill width={40} height={40} style={styles.headerIcon} />
+          <ProfilePhoto size={40} style={styles.headerIcon} />
           <View>
             <Text style={styles.title}>Tasks</Text>
             <Text style={styles.subtitle}>
@@ -80,7 +80,7 @@ function TodoListContent() {
 
         {todos.length === 0 ? (
           <View style={styles.emptyState}>
-            <DottedPill width={120} height={80} color="#D0D0D0" />
+            <ProfilePhoto size={80} />
             <Text style={styles.emptyTitle}>
               {filter === 'completed' 
                 ? 'No completed tasks yet' 
