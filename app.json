@@ -1,28 +1,23 @@
 {
   "expo": {
-    "name": "To Do List App",
-    "slug": "to-do-list-app-xdp6xqh",
+    "name": "Carthigan To-Do",
+    "slug": "carthigan-to-do",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/images/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "app.rork.to-do-list-app-xdp6xqh"
+      "bundleIdentifier": "app.carthigan.todo"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "app.rork.to-do-list-app-xdp6xqh",
+      "package": "app.carthigan.todo",
       "permissions": [
         "android.permission.VIBRATE"
       ]
@@ -34,12 +29,22 @@
       [
         "expo-router",
         {
-          "origin": "https://rork.com/"
+          "origin": "https://carthigan.com/"
         }
-      ]
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {
+        "origin": "https://carthigan.com/"
+      },
+      "eas": {
+        "projectId": "4c00f6f4-2a74-4cbe-8d3c-940d650f8ed8"
+      }
+    },
+    "owner": "edengilbertus"
   }
 }
